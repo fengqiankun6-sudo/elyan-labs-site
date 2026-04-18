@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /assets/private/
+
+# Sitemap
+Sitemap: https://elyanlabs.ai/sitemap.xml
+
+# Crawl delay (be gentle on shared hosting)
+Crawl-delay: 1
